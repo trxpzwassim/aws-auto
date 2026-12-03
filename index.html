@@ -24,21 +24,21 @@ a{color:inherit}
 .btn.line{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
 .btn.line:hover{border-color:var(--ink)}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.hero{background:radial-gradient(1100px 520px at 85% -10%,#2a5bd7 0,transparent 62%),radial-gradient(700px 400px at 0 100%,#0f3a6b 0,transparent 70%),var(--dark);color:#fff;padding:84px 5vw 90px}
+.hero{background:radial-gradient(1100px 520px at 85% -10%,#2a5bd7 0,transparent 62%),radial-gradient(700px 400px at 0 100%,#0f3a6b 0,transparent 70%),var(--dark);color:#fff;padding:44px 5vw 48px}
 .hero-in{max-width:1200px;margin:auto}
-.hero h1{font-size:clamp(2.2rem,5.5vw,4rem);font-weight:800;line-height:1.05;max-width:16ch;animation:in .8s cubic-bezier(.2,.8,.2,1) both}
-.hero p{color:#b8c7e0;max-width:52ch;font-size:1.1rem;margin:18px 0 0;animation:in .8s .12s cubic-bezier(.2,.8,.2,1) both}
+.hero h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;line-height:1.05;max-width:16ch;animation:in .8s cubic-bezier(.2,.8,.2,1) both}
+.hero p{color:#b8c7e0;max-width:56ch;font-size:1rem;margin:12px 0 0;animation:in .8s .12s cubic-bezier(.2,.8,.2,1) both}
 @keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 .search{max-width:1200px;margin:-64px auto 0;padding:0 5vw;position:relative;z-index:5}
 .sbox{background:var(--card);border-radius:16px;box-shadow:var(--sh);padding:18px;display:grid;grid-template-columns:2fr 1.2fr 1.2fr 1.2fr auto;gap:12px;animation:in .8s .25s cubic-bezier(.2,.8,.2,1) both}
 @media(max-width:900px){.sbox{grid-template-columns:1fr 1fr}.sbox .btn,.sbox .q{grid-column:1/-1}}
 label.f{display:grid;gap:4px;font-size:.78rem;font-weight:600;color:var(--mut)}
 input,select,textarea{font:500 1rem 'Inter';padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
-main{max-width:1200px;margin:auto;padding:56px 5vw 24px}
+main{max-width:1200px;margin:auto;padding:32px 5vw 24px}
 .head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:22px}
 .head h2{font-size:1.7rem}.count{color:var(--mut);margin:2px 0 0}
 .head select{width:auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit;transition:box-shadow .3s,transform .3s}
 .card:hover{box-shadow:var(--sh);transform:translateY(-3px)}
 .pic{aspect-ratio:3/2;position:relative;overflow:hidden;background:#1b252d}
@@ -54,32 +54,33 @@ main{max-width:1200px;margin:auto;padding:56px 5vw 24px}
 .specs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:.85rem;color:var(--mut)}
 .specs b{display:block;color:var(--ink);font-weight:600}
 .empty{padding:50px 0;color:var(--mut)}
-.trust{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:48px;padding:48px 5vw}
+.trust{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:32px;padding:32px 5vw}
 .trust div{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}
 .trust h3{font-size:1.05rem;margin-bottom:6px}.trust p{margin:0;color:var(--mut)}
-.contact{max-width:1200px;margin:auto;padding:56px 5vw;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+.contact{max-width:1200px;margin:auto;padding:36px 5vw;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
 .contact h2{font-size:1.7rem}.contact p{color:var(--mut);margin:6px 0 0}
 .contact .acts{display:flex;gap:12px;flex-wrap:wrap}
 footer{border-top:1px solid var(--line);padding:22px 5vw;color:var(--mut);font-size:.88rem;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 footer button{background:none;border:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
-dialog{border:0;border-radius:18px;padding:0;width:min(1040px,95vw);max-height:93vh;background:var(--card);color:var(--ink);box-shadow:0 30px 90px rgba(0,0,0,.5);overflow:auto}
+dialog{border:0;border-radius:18px;padding:0;width:min(960px,94vw);max-height:90vh;background:var(--card);color:var(--ink);box-shadow:0 30px 90px rgba(0,0,0,.5);overflow:auto}
 dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.2,1)}
 dialog::backdrop{background:rgba(5,9,12,.7);backdrop-filter:blur(3px)}
 @keyframes pop{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 .x{position:absolute;top:12px;right:12px;z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:rgba(18,24,31,.75);color:#fff;font-size:1.3rem;cursor:pointer}
 .det{display:grid;grid-template-columns:1.5fr 1fr}
+@media(min-width:821px){.det>div:first-child{position:sticky;top:0;align-self:start}}
 @media(max-width:820px){.det{grid-template-columns:1fr}}
-.gal{position:relative;background:#1b252d;aspect-ratio:4/3}
-.gal img,.gal svg{width:100%;height:100%;object-fit:cover;display:block}
+.gal{position:relative;background:#0b1220;aspect-ratio:4/3;max-height:62vh;width:100%}
+.gal img,.gal svg{width:100%;height:100%;object-fit:contain;display:block}
 .nav{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#12181f;font-size:1.3rem;cursor:pointer}
 .nav.p{left:12px}.nav.n{right:12px}
-.th{display:flex;gap:8px;padding:10px;overflow-x:auto}
-.th img{width:76px;height:54px;object-fit:cover;border-radius:6px;cursor:pointer;opacity:.55;border:2px solid transparent}
+.th{display:flex;flex-wrap:wrap;gap:6px;padding:10px;max-height:150px;overflow-y:auto}
+.th img{width:64px;height:46px;object-fit:cover;border-radius:6px;cursor:pointer;opacity:.55;border:2px solid transparent}
 .th img.on{opacity:1;border-color:var(--acc)}
-.side{padding:30px 28px}
-.side .price{font-size:1.8rem;margin:6px 0 16px}
+.side{padding:20px 22px}
+.side h2{font-size:1.3rem;line-height:1.25}.side .price{font-size:1.2rem;margin:4px 0 8px}.side p{font-size:.92rem;margin:8px 0}
 .side dl{display:grid;grid-template-columns:auto 1fr;gap:0;margin:0 0 18px;border-top:1px solid var(--line)}
-.side dt,.side dd{padding:9px 0;border-bottom:1px solid var(--line);margin:0}
+.side dt,.side dd{padding:6px 0;border-bottom:1px solid var(--line);margin:0}
 .side dt{color:var(--mut)}.side dd{font-weight:600;text-align:right}
 .side .btn{width:100%;margin-top:10px}
 .form{padding:28px;display:grid;gap:12px}
@@ -102,6 +103,10 @@ dialog::backdrop{background:rgba(5,9,12,.7);backdrop-filter:blur(3px)}
 [dir=rtl] .cnt{right:auto;left:12px}[dir=rtl] .x{right:auto;left:12px}
 [dir=rtl] .card{text-align:right}[dir=rtl] .side dd{text-align:left}
 .gal,.th{direction:ltr}
+.gb{position:absolute;left:12px;top:12px;z-index:4;display:flex;gap:8px;flex-wrap:wrap}.gb .p360{position:static}
+.spin{position:absolute;inset:0;background:#000;overflow:hidden;cursor:grab}
+.sh{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(8,20,42,.75);color:#fff;font-size:.8rem;padding:5px 14px;border-radius:999px;pointer-events:none;white-space:nowrap}
+[dir=rtl] .gb{left:auto;right:12px}
 .st{position:absolute;left:12px;bottom:12px;padding:5px 12px;border-radius:6px;font-size:.8rem;font-weight:700;color:#fff;background:#d97706}
 .st-vendue{background:#b91c1c}.st-reserve{background:#d97706}
 .st.inl{position:static;display:inline-block;margin:6px 0 0}
@@ -110,7 +115,7 @@ dialog::backdrop{background:rgba(5,9,12,.7);backdrop-filter:blur(3px)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.chips span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:.82rem}
 .share{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.share[hidden]{display:none}.share a,.share button{font:600 .85rem 'Inter';padding:8px 12px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;cursor:pointer}
 .chk{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:6px 14px}.chk label{display:flex;gap:8px;align-items:center;font-size:.9rem}.chk input{width:auto}.chk h4{grid-column:1/-1;margin:8px 0 0;font:700 .9rem 'Manrope'}
-.where{max-width:1200px;margin:auto;padding:56px 5vw 0}.wi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}.wi h2{font-size:1.5rem}.wi p{margin:6px 0 0;color:var(--mut)}
+.where{max-width:1200px;margin:auto;padding:36px 5vw 0}.wi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}.wi h2{font-size:1.5rem}.wi p{margin:6px 0 0;color:var(--mut)}
 </style>
 <style>artifact-sync,artifact-local{display:contents}</style></head>
 <body>
@@ -172,7 +177,7 @@ dialog::backdrop{background:rgba(5,9,12,.7);backdrop-filter:blur(3px)}
   <div class="two"><button class="btn line" id="sset">Enregistrer les paramètres</button><button class="btn line" id="lout">Se déconnecter</button></div>
 </div></dialog>
 
-<script type="application/json" id="data">{"phone": "0123456789", "auth": {"user": "admin", "salt": "fa26k1", "hash": "3828e6a3c17cb13a4feeca299d262883a5906ace66f45a54e06397b122f0f753"}, "cars": [{"id": "s2", "name": "Renault Clio 5", "year": 2022, "price": 202, "km": 22000, "fuel": "Essence", "gear": "Manuelle", "wilaya": "Blida", "engine": "1.0 TCe 90 ch", "desc": "Low mileage, air conditioning, reversing camera. Example listing.", "pics": [], "pano": "", "descAr": "عدد قليل من الكيلومترات، مكيف هواء، كاميرا خلفية. إعلان تجريبي."}, {"id": "s1", "name": "Peugeot 208", "year": 2021, "price": 2850000, "km": 48000, "fuel": "Essence", "gear": "Manuelle", "engine": "1.2 PureTech 100 ch", "wilaya": "Alger", "desc": "One owner, full service history, clean inside and out. Example listing.", "pics": [], "descAr": "مالك واحد، سجل صيانة كامل، نظيفة من الداخل والخارج. إعلان تجريبي."}, {"id": "s3", "name": "Hyundai Tucson", "year": 2019, "price": 4950000, "km": 92000, "fuel": "Diesel", "gear": "Automatique", "engine": "2.0 CRDi 185 ch", "wilaya": "Oran", "desc": "Family SUV with leather seats and a sunroof. Example listing.", "pics": [], "descAr": "سيارة عائلية رياضية بمقاعد جلدية وفتحة سقف. إعلان تجريبي."}, {"id": "s4", "name": "Volkswagen Golf 7", "year": 2018, "price": 3650000, "km": 104000, "fuel": "Diesel", "gear": "Automatique", "engine": "1.6 TDI 110 ch", "wilaya": "Constantine", "desc": "Well kept, new tyres, recently serviced. Example listing.", "pics": [], "descAr": "محافظ عليها جيداً، عجلات جديدة، صيانة حديثة. إعلان تجريبي."}]}</script>
+<script type="application/json" id="data">{"phone": "0123456789", "auth": {"user": "admin", "salt": "fa26k1", "hash": "3828e6a3c17cb13a4feeca299d262883a5906ace66f45a54e06397b122f0f753"}, "cars": [{"id": "c-tiguan-2024", "name": "Volkswagen Tiguan 2.0 TSI SEL", "year": 2024, "price": 0, "km": 27473, "fuel": "Essence", "gear": "Automatique", "wilaya": "", "engine": "2.0 TSI", "desc": "Volkswagen Tiguan 2.0 TSI finition SEL, 2024, boîte automatique, 27 473 km. Intérieur cuir bordeaux et noir, cockpit numérique, écran tactile avec navigation et vue panoramique à 360°, sièges électriques à mémoire, toit ouvrant, éclairage d’ambiance.", "descAr": "فولكسفاغن تيغوان 2.0 TSI فئة SEL موديل 2024، علبة أوتوماتيكية، 27473 كم. مقصورة جلدية بلون العنابي والأسود، لوحة عدادات رقمية، شاشة لمس مع نظام ملاحة وكاميرا بزاوية 360°، مقاعد كهربائية بذاكرة، فتحة سقف وإضاءة محيطية.", "pics": ["/_blob/c6a4ca9d15fe438374d08e6f0163aa7f", "/_blob/ad2c576105de5e5b44510605753883dc", "/_blob/87c312c740364a7cc59db510e7950239", "/_blob/d0c36975321600dea11cc85d3c8b1701", "/_blob/b2fc36d8de3d5d7cc5066495e6bdd43f", "/_blob/dff6dd66e68ae4e50fe69fbf7f1c6529", "/_blob/b49956136b851f4841cbcc4969a938db", "/_blob/8ad797edd6695de3d0a748e23f7e4170", "/_blob/44b1e1a89c7a7031349c0e31c342256d", "/_blob/650afc4e454c6bd63b92391d358d0b4b", "/_blob/427e1f640985491100d5639f731518b1", "/_blob/e50e5e8042a25315a5e74e2ec00f86cf", "/_blob/15320849a5451ff0aec2b97ae078be40", "/_blob/8ffd00001e820378bba1ed3388a495bf", "/_blob/ef9fad817d2dbc148945daeb147ef74d", "/_blob/20711feffe6ef216dde0bfeca4607bd7", "/_blob/3bbf6200ff005697c4aa43b4b73ab5a4"], "status": "dispo", "equip": ["Climatisation", "Caméra de recul", "Radar de recul", "GPS", "Toit ouvrant", "Sièges en cuir", "Régulateur de vitesse", "Bluetooth"], "papers": [], "spin": ["/_blob/c6a4ca9d15fe438374d08e6f0163aa7f", "/_blob/ad2c576105de5e5b44510605753883dc", "/_blob/87c312c740364a7cc59db510e7950239", "/_blob/d0c36975321600dea11cc85d3c8b1701", "/_blob/b2fc36d8de3d5d7cc5066495e6bdd43f", "/_blob/dff6dd66e68ae4e50fe69fbf7f1c6529", "/_blob/b49956136b851f4841cbcc4969a938db", "/_blob/8ad797edd6695de3d0a748e23f7e4170"]}]}</script>
 <script>
 const $=i=>document.getElementById(i);
 let D=JSON.parse($("data").textContent);
@@ -189,7 +194,7 @@ const PHONE=D.phone;let lang="fr";try{lang=localStorage.getItem("lang")==="ar"?"
 const all=()=>D.cars;
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
 const nf=n=>new Intl.NumberFormat("fr-DZ").format(n);
-const dzd=n=>nf(n)+(lang==="ar"?" دج":" DZD");const KM=()=>lang==="ar"?"كم":"km";
+const dzd=n=>n?nf(n)+(lang==="ar"?" دج":" DZD"):T("Prix sur demande");const KM=()=>lang==="ar"?"كم":"km";
 const ph=`<svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a45"/><stop offset="1" stop-color="#141c22"/></linearGradient></defs><rect width="300" height="200" fill="url(#g)"/><g transform="translate(60,70)" fill="none" stroke="#6f8593" stroke-width="3" stroke-linejoin="round"><path d="M0 60 L10 38 Q16 30 30 28 L62 8 Q70 3 82 3 L130 3 Q146 3 156 16 L172 28 Q190 30 194 44 L196 60Z"/><circle cx="52" cy="62" r="13"/><circle cx="148" cy="62" r="13"/></g><text x="150" y="172" text-anchor="middle" fill="#6f8593" font-family="Inter,sans-serif" font-size="12">Photo bientôt disponible</text></svg>`;
 const img=(c,i=0)=>c.pics&&c.pics[i]?`<img src="${c.pics[i]}" alt="${esc(c.name)}, photo ${i+1}">`:ph;
 const wa=t=>`https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
@@ -200,10 +205,25 @@ function render(){
   let l=all();
   l.sort(s==="low"?(a,b)=>a.price-b.price:s==="high"?(a,b)=>b.price-a.price:s==="km"?(a,b)=>a.km-b.km:(a,b)=>b.year-a.year);l.sort((a,b)=>(a.status==="vendue")-(b.status==="vendue"));
   $("count").textContent=lang==="ar"?l.length+" سيارة":l.length+(l.length>1?" voitures trouvées":" voiture trouvée");
-  $("grid").innerHTML=l.length?l.map(c=>`<button class="card${c.status==="vendue"?" sold":""}" data-id="${c.id}"><div class="pic">${img(c)}<span class="pill">${c.year}</span>${c.status&&c.status!=="dispo"?`<span class="st st-${c.status}">${STL[c.status]}</span>`:""}${c.pano?'<span class="pill p3">360°</span>':""}${c.pics&&c.pics.length>1?`<span class="cnt">${c.pics.length} ${lang==="ar"?"صور":"photos"}</span>`:""}</div><div class="body"><h3>${esc(c.name)}</h3><p class="sub">${esc(c.engine?c.engine+", ":"")}${esc(T(c.wilaya||"Algérie"))}</p><div class="specs"><span>Kilométrage<b>${nf(c.km)} ${KM()}</b></span><span>Carburant<b>${esc(c.fuel)}</b></span><span>Boîte<b>${esc(c.gear)}</b></span></div><div class="row"><span class="price">${dzd(c.price)}</span><span>Voir</span></div></div></button>`).join(""):'<p class="empty">Aucune voiture disponible pour le moment.</p>';tr($("grid"));
+  $("grid").innerHTML=l.length?l.map(c=>`<button class="card${c.status==="vendue"?" sold":""}" data-id="${c.id}"><div class="pic">${img(c)}<span class="pill">${c.year}</span>${c.status&&c.status!=="dispo"?`<span class="st st-${c.status}">${STL[c.status]}</span>`:""}${c.pano||c.spin?'<span class="pill p3">360°</span>':""}${c.pics&&c.pics.length>1?`<span class="cnt">${c.pics.length} ${lang==="ar"?"صور":"photos"}</span>`:""}</div><div class="body"><h3>${esc(c.name)}</h3><p class="sub">${esc(c.engine?c.engine+", ":"")}${esc(T(c.wilaya||"Algérie"))}</p><div class="specs"><span>Kilométrage<b>${nf(c.km)} ${KM()}</b></span><span>Carburant<b>${esc(c.fuel)}</b></span><span>Boîte<b>${esc(c.gear)}</b></span></div><div class="row"><span class="price">${dzd(c.price)}</span><span>Voir</span></div></div></button>`).join(""):'<p class="empty">Aucune voiture disponible pour le moment.</p>';tr($("grid"));
 }
 let cur,idx,pv=null;
 const loadThree=()=>window.THREE?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";s.onload=ok;s.onerror=no;document.head.appendChild(s)});
+function spinView(urls,host){
+  const n=urls.length;urls.forEach(u=>{new Image().src=u});
+  host.innerHTML='<div class="spin"></div><div class="sh">'+T("Faites glisser pour tourner")+'</div>';
+  const st=host.firstChild,hint=host.lastChild,A=document.createElement("img"),B=document.createElement("img");
+  [A,B].forEach(i=>{i.draggable=false;i.alt="";i.style.cssText="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none";st.appendChild(i)});
+  let pos=0,down=false,sx=0,sp=0,auto=true,raf,last=-1;
+  const draw=()=>{const p=((pos%n)+n)%n,i=Math.floor(p),f=p-i;if(i!==last){A.src=urls[i];B.src=urls[(i+1)%n];last=i}B.style.opacity=f};
+  host.style.touchAction="pan-y";
+  host.onpointerdown=e=>{down=true;auto=false;hint.style.display="none";sx=e.clientX;sp=pos;host.setPointerCapture(e.pointerId)};
+  host.onpointermove=e=>{if(!down)return;pos=sp-(e.clientX-sx)/host.clientWidth*n*.8;draw()};
+  host.onpointerup=host.onpointercancel=()=>{down=false};
+  const loop=()=>{raf=requestAnimationFrame(loop);if(auto){pos+=.012;draw()}};
+  draw();loop();
+  return()=>{cancelAnimationFrame(raf);host.onpointerdown=host.onpointermove=host.onpointerup=host.onpointercancel=null;host.innerHTML=""};
+}
 async function pano360(url,host){
   await loadThree();
   const w=host.clientWidth,h=host.clientHeight,r=new THREE.WebGLRenderer({antialias:true});
@@ -223,7 +243,7 @@ async function pano360(url,host){
 function show(i){const n=cur.pics&&cur.pics.length||1;idx=(i+n)%n;$("gal").firstElementChild&&0;$("gimg").innerHTML=img(cur,idx);document.querySelectorAll(".th img").forEach((t,k)=>t.classList.toggle("on",k===idx))}
 function open(id){
   if(pv){pv();pv=null}cur=all().find(x=>x.id===id);if(!cur)return;const n=cur.pics&&cur.pics.length||1;
-  $("db").innerHTML=`<div class="det"><div><div class="gal" id="gal"><span id="gimg">${img(cur,0)}</span>${cur.pano?'<button class="btn sm p360">Vue 360°</button><div class="pbox" id="pbox" hidden></div>':""}${n>1?'<button class="nav p" aria-label="Photo précédente">‹</button><button class="nav n" aria-label="Photo suivante">›</button>':""}</div>${n>1?`<div class="th">${cur.pics.map((p,i)=>`<img src="${p}" alt="Photo ${i+1}" data-i="${i}" class="${i?"":"on"}">`).join("")}</div>`:""}</div>
+  $("db").innerHTML=`<div class="det"><div><div class="gal" id="gal"><span id="gimg">${img(cur,0)}</span>${cur.pano||cur.spin?`<div class="gb">${cur.pano?'<button class="btn sm p360">Vue 360°</button>':""}${cur.spin?'<button class="btn sm p360 ps">Tour à 360°</button>':""}</div><div class="pbox" id="pbox" hidden></div>`:""}${n>1?'<button class="nav p" aria-label="Photo précédente">‹</button><button class="nav n" aria-label="Photo suivante">›</button>':""}</div>${n>1?`<div class="th">${cur.pics.map((p,i)=>`<img src="${p}" alt="Photo ${i+1}" data-i="${i}" class="${i?"":"on"}">`).join("")}</div>`:""}</div>
   <div class="side"><h2>${esc(cur.name)}</h2>${cur.status&&cur.status!=="dispo"?`<span class="st st-${cur.status} inl">${STL[cur.status]}</span>`:""}<div class="price">${dzd(cur.price)}</div>
   <dl><dt>Année</dt><dd>${cur.year}</dd><dt>Kilométrage</dt><dd>${nf(cur.km)} ${KM()}</dd><dt>Carburant</dt><dd>${esc(cur.fuel)}</dd><dt>Moteur</dt><dd>${esc(cur.engine||"Non précisé")}</dd><dt>Boîte</dt><dd>${esc(cur.gear)}</dd><dt>Ville</dt><dd>${esc(cur.wilaya||"Algérie")}</dd></dl>
   <p>${esc(lang==="ar"&&cur.descAr?cur.descAr:(cur.desc||""))}</p>${chips(cur)}
@@ -233,7 +253,9 @@ function open(id){
   $("db").querySelectorAll(".th img").forEach(t=>t.onclick=()=>show(+t.dataset.i));
   const sb=$("shareBtn");
   if(sb)sb.onclick=()=>{const p=$("sharep");p.hidden=!p.hidden;if(p.hidden)return;const u=(D.shop.url||location.href).split("#")[0]+"#car-"+cur.id,tx=`${cur.name} (${cur.year}), ${dzd(cur.price)}`;p.querySelector("[data-n=wa]").href="https://wa.me/?text="+encodeURIComponent(tx+"\n"+u);p.querySelector("[data-n=fb]").href="https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(u);p.querySelector("[data-n=cp]").onclick=async()=>{try{await navigator.clipboard.writeText(u);alert(T("Lien copié. Collez-le dans Instagram, Facebook ou une conversation."))}catch(e){prompt(T("Copiez ce lien :"),u)}}};
-  const pb=$("db").querySelector(".p360");
+  const ps=$("db").querySelector(".ps");
+  if(ps)ps.onclick=()=>{const box=$("pbox");if(pv){pv();pv=null;box.hidden=true;ps.textContent=T("Tour à 360°");return}box.hidden=false;ps.textContent=T("Retour aux photos");pv=spinView(cur.spin,box)};
+  const pb=$("db").querySelector(".p360:not(.ps)");
   if(pb)pb.onclick=async()=>{const box=$("pbox");if(pv){pv();pv=null;box.hidden=true;pb.textContent=T("Vue 360°");return}box.hidden=false;pb.textContent=T("Retour aux photos");try{pv=await pano360(cur.pano,box)}catch(e){box.hidden=true;pb.textContent=T("Vue 360°");alert("Impossible de charger la vue 360°. Vérifiez votre connexion et réessayez.")}};
   tr($("db"));$("dlg").showModal();
 }
@@ -306,7 +328,7 @@ async function persist(msg){
 $("save").onclick=async()=>{
   const name=$("nName").value.trim(),price=+$("nPrice").value;
   if(!name||!price){$("amsg").textContent="Indiquez le nom et le prix de la voiture.";return}
-  const car={id:editId||"c"+Date.now(),name,year:+$("nYear").value||new Date().getFullYear(),price,km:+$("nKm").value||0,fuel:$("nFuel").value,gear:$("nGear").value,wilaya:$("nWilaya").value.trim(),engine:$("nEngine").value.trim(),desc:$("nDesc").value.trim(),descAr:$("nDescAr").value.trim(),pics:[...pics],pano,status:$("nStatus").value,equip:chk("eq"),papers:chk("pp")};
+  const car={id:editId||"c"+Date.now(),name,year:+$("nYear").value||new Date().getFullYear(),price,km:+$("nKm").value||0,fuel:$("nFuel").value,gear:$("nGear").value,wilaya:$("nWilaya").value.trim(),engine:$("nEngine").value.trim(),desc:$("nDesc").value.trim(),descAr:$("nDescAr").value.trim(),pics:[...pics],pano,spin:(D.cars.find(x=>x.id===editId)||{}).spin,status:$("nStatus").value,equip:chk("eq"),papers:chk("pp")};
   D.cars=editId?D.cars.map(x=>x.id===editId?car:x):[car,...D.cars];
   await persist(editId?"Voiture modifiée.":"Voiture ajoutée.");
 };
@@ -320,7 +342,7 @@ $("sset").onclick=async()=>{
   }
   await persist("Paramètres enregistrés.");
 };
-const AR={"Disponible":"متوفرة","Réservée":"محجوزة","Vendue":"مباعة","Partager":"مشاركة","Copier le lien":"نسخ الرابط","Où nous trouver":"أين تجدنا","Ouvrir dans Google Maps":"افتح في خرائط جوجل","Adresse à venir":"العنوان قريباً","Horaires :":"ساعات العمل :","Lien copié. Collez-le dans Instagram, Facebook ou une conversation.":"تم نسخ الرابط. الصقه في إنستغرام أو فيسبوك أو محادثة.","Copiez ce lien :":"انسخ هذا الرابط :","Climatisation":"مكيف هواء","Caméra de recul":"كاميرا خلفية","Radar de recul":"رادار خلفي","GPS":"جي بي إس","Toit ouvrant":"فتحة سقف","Sièges en cuir":"مقاعد جلدية","Bluetooth":"بلوتوث","Régulateur de vitesse":"مثبت السرعة","Vitres électriques":"نوافذ كهربائية","Carte grise":"البطاقة الرمادية","Première main":"مالك أول","Deux clés":"مفتاحان","Contrôle technique":"الفحص التقني","Carnet d’entretien":"دفتر الصيانة","Sans accident":"بدون حوادث","Voitures": "السيارات", "Pourquoi nous": "لماذا نحن", "Contact": "تواصل", "WhatsApp": "واتساب", "Écrire sur WhatsApp": "راسلنا عبر واتساب", "Appelez-nous": "اتصل بنا", "Des voitures d’occasion de qualité, vendues directement par le propriétaire.": "سيارات مستعملة ذات جودة، تُباع مباشرة من المالك.", "Chaque voiture est présentée avec tous ses détails et de vraies photos. Trouvez la vôtre, puis appelez-nous ou écrivez-nous pour organiser une visite.": "كل سيارة معروضة بتفاصيلها الكاملة وصور حقيقية. اختر سيارتك ثم اتصل بنا أو راسلنا لترتيب زيارة.", "Voitures disponibles": "السيارات المتوفرة", "Les plus récentes": "الأحدث", "Prix : croissant": "السعر: من الأقل إلى الأعلى", "Prix : décroissant": "السعر: من الأعلى إلى الأقل", "Kilométrage le plus bas": "الأقل مسافة مقطوعة", "Aucune voiture disponible pour le moment.": "لا توجد سيارات متوفرة حالياً.", "Kilométrage": "المسافة المقطوعة", "Carburant": "الوقود", "Boîte": "علبة السرعات", "Voir": "عرض", "Alger": "الجزائر العاصمة", "Blida": "البليدة", "Oran": "وهران", "Constantine": "قسنطينة", "Algérie": "الجزائر", "Essence": "بنزين", "Diesel": "ديزل", "GPL": "غاز البترول المسال", "Hybride": "هجين", "Électrique": "كهربائية", "Manuelle": "يدوية", "Automatique": "أوتوماتيكية", "Tous les détails de chaque voiture": "كل تفاصيل كل سيارة", "L’année, le kilométrage, le carburant, la boîte et la ville sont indiqués d’emblée. Aucune surprise.": "السنة والمسافة المقطوعة والوقود وعلبة السرعات والمدينة مذكورة مسبقاً. لا مفاجآت.", "Directement du propriétaire": "مباشرة من المالك", "Vous traitez avec nous, sans intermédiaire. Posez toutes vos questions avant de vous déplacer.": "تتعامل معنا مباشرة دون وسيط. اطرح كل أسئلتك قبل أن تتنقل.", "Voyez-la avant d’acheter": "عايِنها قبل الشراء", "Les visites et les essais sont organisés après un premier échange.": "تُنظَّم الزيارات والتجارب بعد أول تواصل بيننا.", "Une voiture vous intéresse ?": "هل أعجبتك سيارة؟", "Appelez-nous ou écrivez-nous. Nous répondons en général dans la journée.": "اتصل بنا أو راسلنا. نرد عادةً في نفس اليوم.", "© Family Auto Algérie": "© Family Auto الجزائر", "Administration": "الإدارة", "Année": "السنة", "Moteur": "المحرك", "Non précisé": "غير محدد", "Ville": "المدينة", "Appeler le propriétaire": "اتصل بالمالك", "Vue 360°": "عرض 360°", "Retour aux photos": "العودة إلى الصور", "Trier par": "ترتيب حسب", "Photo précédente": "الصورة السابقة", "Photo suivante": "الصورة التالية", "Fermer": "إغلاق"};
+const AR={"Tour à 360°":"جولة 360°","Faites glisser pour tourner":"اسحب للدوران","Prix sur demande":"السعر عند الطلب","Disponible":"متوفرة","Réservée":"محجوزة","Vendue":"مباعة","Partager":"مشاركة","Copier le lien":"نسخ الرابط","Où nous trouver":"أين تجدنا","Ouvrir dans Google Maps":"افتح في خرائط جوجل","Adresse à venir":"العنوان قريباً","Horaires :":"ساعات العمل :","Lien copié. Collez-le dans Instagram, Facebook ou une conversation.":"تم نسخ الرابط. الصقه في إنستغرام أو فيسبوك أو محادثة.","Copiez ce lien :":"انسخ هذا الرابط :","Climatisation":"مكيف هواء","Caméra de recul":"كاميرا خلفية","Radar de recul":"رادار خلفي","GPS":"جي بي إس","Toit ouvrant":"فتحة سقف","Sièges en cuir":"مقاعد جلدية","Bluetooth":"بلوتوث","Régulateur de vitesse":"مثبت السرعة","Vitres électriques":"نوافذ كهربائية","Carte grise":"البطاقة الرمادية","Première main":"مالك أول","Deux clés":"مفتاحان","Contrôle technique":"الفحص التقني","Carnet d’entretien":"دفتر الصيانة","Sans accident":"بدون حوادث","Voitures": "السيارات", "Pourquoi nous": "لماذا نحن", "Contact": "تواصل", "WhatsApp": "واتساب", "Écrire sur WhatsApp": "راسلنا عبر واتساب", "Appelez-nous": "اتصل بنا", "Des voitures d’occasion de qualité, vendues directement par le propriétaire.": "سيارات مستعملة ذات جودة، تُباع مباشرة من المالك.", "Chaque voiture est présentée avec tous ses détails et de vraies photos. Trouvez la vôtre, puis appelez-nous ou écrivez-nous pour organiser une visite.": "كل سيارة معروضة بتفاصيلها الكاملة وصور حقيقية. اختر سيارتك ثم اتصل بنا أو راسلنا لترتيب زيارة.", "Voitures disponibles": "السيارات المتوفرة", "Les plus récentes": "الأحدث", "Prix : croissant": "السعر: من الأقل إلى الأعلى", "Prix : décroissant": "السعر: من الأعلى إلى الأقل", "Kilométrage le plus bas": "الأقل مسافة مقطوعة", "Aucune voiture disponible pour le moment.": "لا توجد سيارات متوفرة حالياً.", "Kilométrage": "المسافة المقطوعة", "Carburant": "الوقود", "Boîte": "علبة السرعات", "Voir": "عرض", "Alger": "الجزائر العاصمة", "Blida": "البليدة", "Oran": "وهران", "Constantine": "قسنطينة", "Algérie": "الجزائر", "Essence": "بنزين", "Diesel": "ديزل", "GPL": "غاز البترول المسال", "Hybride": "هجين", "Électrique": "كهربائية", "Manuelle": "يدوية", "Automatique": "أوتوماتيكية", "Tous les détails de chaque voiture": "كل تفاصيل كل سيارة", "L’année, le kilométrage, le carburant, la boîte et la ville sont indiqués d’emblée. Aucune surprise.": "السنة والمسافة المقطوعة والوقود وعلبة السرعات والمدينة مذكورة مسبقاً. لا مفاجآت.", "Directement du propriétaire": "مباشرة من المالك", "Vous traitez avec nous, sans intermédiaire. Posez toutes vos questions avant de vous déplacer.": "تتعامل معنا مباشرة دون وسيط. اطرح كل أسئلتك قبل أن تتنقل.", "Voyez-la avant d’acheter": "عايِنها قبل الشراء", "Les visites et les essais sont organisés après un premier échange.": "تُنظَّم الزيارات والتجارب بعد أول تواصل بيننا.", "Une voiture vous intéresse ?": "هل أعجبتك سيارة؟", "Appelez-nous ou écrivez-nous. Nous répondons en général dans la journée.": "اتصل بنا أو راسلنا. نرد عادةً في نفس اليوم.", "© Family Auto Algérie": "© Family Auto الجزائر", "Administration": "الإدارة", "Année": "السنة", "Moteur": "المحرك", "Non précisé": "غير محدد", "Ville": "المدينة", "Appeler le propriétaire": "اتصل بالمالك", "Vue 360°": "عرض 360°", "Retour aux photos": "العودة إلى الصور", "Trier par": "ترتيب حسب", "Photo précédente": "الصورة السابقة", "Photo suivante": "الصورة التالية", "Fermer": "إغلاق"};
 const T=s=>lang==="ar"&&AR[s]!==undefined?AR[s]:s;
 function tr(root){
   if(!root)return;
